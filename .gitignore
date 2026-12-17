@@ -1,0 +1,20 @@
+# Build outputs
+build/
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.res
+*.log
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local scratch
+_shots/

@@ -1,0 +1,5 @@
+LIBRARY SeamBarTap
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE
+    SeamBarCallWndProc PRIVATE
